@@ -1,21 +1,20 @@
-import { Home } from '@design';
+import { Home, GameData } from '@design';
 import { IGameDataProps } from '../adapters/interfaces';
 import GameDataDifficult from './GameDataDifficult';
 import GameDataHint from './GameDataHint';
 import GameDataPoints from './GameDataPoints';
-import GameDataTotal from './GameDataTotal';
 import GameDataWord from './GameDataWord';
 import GameDataWrongs from './GameDataWrongs';
 import FlexColumn from './Style/FlexColumn';
 
-export default function GameData(props: IGameDataProps) {
+export default function OldGameData(props: IGameDataProps) {
   return (
     <FlexColumn alignItems="center" justifyContent="center" flex="1">
       {props.isLoading ? (
         <Home.GameDataLoading />
       ) : (
         <>
-          <GameDataTotal gameData={props.gameData} />
+          <GameData.Total total={props.gameData.performance.game.won.total} />
           <GameDataWord gameData={props.gameData} />
           <GameDataPoints gameData={props.gameData} />
           <GameDataHint gameData={props.gameData} />

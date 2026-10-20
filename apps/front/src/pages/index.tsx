@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import PageDefault from '../components/PageDefault';
 import Keyboard from '../components/GameKeyboard';
-import GameData from '../components/GameData';
+import OldGameData from '../components/GameData';
 import GameWrap from '../components/Style/GameWrap';
 import { Modal } from '../components/Modal';
 import { GameRanking } from '../components/GameRanking';
@@ -38,7 +38,10 @@ export default function App() {
       >
         <Home.Title>Jogo da forca</Home.Title>
         <GameWrap>
-          <GameData isLoading={gameState === 'starting'} gameData={gameData} />
+          <OldGameData
+            isLoading={gameState === 'starting'}
+            gameData={gameData}
+          />
           <hr />
           <Keyboard
             alreadyTried={gameData.triedLetters}
