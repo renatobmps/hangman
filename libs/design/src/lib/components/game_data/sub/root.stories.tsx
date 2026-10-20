@@ -48,6 +48,7 @@ export const Home = {
       <>
         <GameData.Total total={404} />
         <GameData.Word word="_____ ______" />
+        <GameData.Points lives={6} />
       </>
     ),
   },
