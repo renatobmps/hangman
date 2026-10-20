@@ -4,11 +4,10 @@ import GameDataDifficult from './GameDataDifficult';
 import GameDataHint from './GameDataHint';
 import GameDataPoints from './GameDataPoints';
 import GameDataWrongs from './GameDataWrongs';
-import FlexColumn from './Style/FlexColumn';
 
 export default function OldGameData(props: IGameDataProps) {
   return (
-    <FlexColumn alignItems="center" justifyContent="center" flex="1">
+    <GameData.Root>
       {props.isLoading ? (
         <Home.GameDataLoading />
       ) : (
@@ -21,6 +20,6 @@ export default function OldGameData(props: IGameDataProps) {
           <GameDataWrongs gameData={props.gameData} />
         </>
       )}
-    </FlexColumn>
+    </GameData.Root>
   );
 }
