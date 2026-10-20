@@ -39,6 +39,7 @@
   --animate-wiggle: wiggle 0.5s ease-in-out infinite;
   --animate-skeleton: skeleton 0.8s linear infinite;
   --color-brand: #009688;
-  --default-font-family: 'Chawp', 'Inter', sans-serif;
+  --default-font-family: 'Inter', sans-serif;
   --font-title: 'Eraser', sans-serif;
+  --font-paragraph: 'Chawp', sans-serif;
 }
