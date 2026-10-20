@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/react-vite';
-import { Home } from '../';
+import { Home } from '..';
 import { expect } from 'storybook/test';
 
 const meta = {

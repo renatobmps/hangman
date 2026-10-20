@@ -1,12 +1,12 @@
 import type { Meta, StoryObj } from '@storybook/react-vite';
-import { Home } from '..';
+import { AppLayout } from '..';
 
 const meta = {
-  component: Home.Loading,
-} satisfies Meta<typeof Home.Loading>;
+  component: AppLayout.Loading,
+} satisfies Meta<typeof AppLayout.Loading>;
 export default meta;
 
-type Story = StoryObj<typeof Home.Loading>;
+type Story = StoryObj<typeof AppLayout.Loading>;
 
 export const WordLoading = {
   args: {

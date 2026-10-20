@@ -1,2 +1,2 @@
-export * from './lib/design';
-export * from './lib/home';
+export * from './lib/page';
+export * from './lib/layout';
