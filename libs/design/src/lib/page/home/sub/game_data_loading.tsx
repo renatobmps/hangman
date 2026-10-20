@@ -1,6 +1,7 @@
-import { AppLayout } from '@design';
+import { PropsWithChildren } from 'react';
+import { AppLayout } from '../../../layout';
 
-export default function GameDataLoading() {
+export const _GameDataLoading = ({ children }: PropsWithChildren) => {
   return (
     <>
       <AppLayout.Loading width="108.31px" height="24px" />
@@ -10,4 +11,4 @@ export default function GameDataLoading() {
       <AppLayout.Loading width="203.72px" height="24px" />
     </>
   );
-}
+};

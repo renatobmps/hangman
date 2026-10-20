@@ -1,7 +1,7 @@
+import { Home } from '@design';
 import { IGameDataProps } from '../adapters/interfaces';
 import GameDataDifficult from './GameDataDifficult';
 import GameDataHint from './GameDataHint';
-import GameDataLoading from './GameDataLoading';
 import GameDataPoints from './GameDataPoints';
 import GameDataTotal from './GameDataTotal';
 import GameDataWord from './GameDataWord';
@@ -12,7 +12,7 @@ export default function GameData(props: IGameDataProps) {
   return (
     <FlexColumn alignItems="center" justifyContent="center" flex="1">
       {props.isLoading ? (
-        <GameDataLoading />
+        <Home.GameDataLoading />
       ) : (
         <>
           <GameDataTotal gameData={props.gameData} />
