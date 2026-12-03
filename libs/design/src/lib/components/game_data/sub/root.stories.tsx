@@ -42,18 +42,6 @@ export const Default = {
   },
 } satisfies Story;
 
-export const Home = {
-  args: {
-    children: (
-      <>
-        <GameData.Total total={404} />
-        <GameData.Word word="_____ ______" />
-        <GameData.Points lives={6} />
-      </>
-    ),
-  },
-} satisfies Story;
-
 export const Loading = {
   args: {
     children: (
@@ -63,6 +51,24 @@ export const Loading = {
         <AppLayout.Loading width="141.41px" height="24px" />
         <AppLayout.Loading width="169.03px" height="24px" />
         <AppLayout.Loading width="203.72px" height="24px" />
+      </>
+    ),
+  },
+} satisfies Story;
+
+export const Home = {
+  args: {
+    children: (
+      <>
+        <GameData.Total>404</GameData.Total>
+        <GameData.Word>_____ ______</GameData.Word>
+        <GameData.Points>6</GameData.Points>
+        <GameData.Hint>Objeto</GameData.Hint>
+        <GameData.Difficult difficult={2} />
+        <GameData.Wrong
+          triedLetters={['a', 'e', 'j', 'l', 'n', 's', 'w']}
+          word="_ele__ne"
+        />
       </>
     ),
   },

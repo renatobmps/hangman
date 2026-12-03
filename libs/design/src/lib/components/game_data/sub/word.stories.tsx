@@ -10,18 +10,18 @@ type Story = StoryObj<typeof GameData.Word>;
 
 export const Word = {
   args: {
-    word: 'Spotify',
+    children: 'Spotify',
   },
 } satisfies Story;
 
 export const WordPartial = {
   args: {
-    word: '__o____',
+    children: '__o____',
   },
 } satisfies Story;
 
 export const WordEmpty = {
   args: {
-    word: '____ __ _______',
+    children: '____ __ _______',
   },
 } satisfies Story;

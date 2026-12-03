@@ -10,6 +10,6 @@ type Story = StoryObj<typeof GameData.Total>;
 
 export const WordLoading = {
   args: {
-    total: 402,
+    children: 402,
   },
 } satisfies Story;

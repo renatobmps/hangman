@@ -10,6 +10,6 @@ type Story = StoryObj<typeof GameData.Points>;
 
 export const Default = {
   args: {
-    lives: 6,
+    children: 6,
   },
 } satisfies Story;
