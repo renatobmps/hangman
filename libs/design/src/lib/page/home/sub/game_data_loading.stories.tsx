@@ -10,20 +10,4 @@ type Story = StoryObj<typeof Home.GameDataLoading>;
 
 export const Default = {
   args: {},
-  decorators: [
-    (Story) => {
-      return (
-        <div
-          style={{
-            display: 'flex',
-            flexDirection: 'column',
-            gap: '16px',
-            alignItems: 'center',
-          }}
-        >
-          <Story />
-        </div>
-      );
-    },
-  ],
 } satisfies Story;
