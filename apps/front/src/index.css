@@ -2,19 +2,19 @@
   --color-1: #009688;
 }
 
-.eraser {
+/* .eraser {
   font-family: "Eraser", sans-serif !important;
-}
+} */
 
 .chawp {
   font-family: "Chawp", sans-serif !important;
 }
 
-* {
+/* * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-}
+} */
 
 *::-webkit-scrollbar {
   background-color: lightgray;
@@ -62,7 +62,7 @@ code {
   justify-content: center;
   min-height: 100vh;
 
-  &.username_natalia {
+  /* &.username_natalia {
     --color-1: #6800ff;
   }
 
@@ -72,7 +72,7 @@ code {
 
   &.username_renatobmps {
     --color-1: #fd852d
-  }
+  } */
 }
 
 #root > main,
