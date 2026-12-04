@@ -12,24 +12,6 @@ export interface IGameKeyboardProps {
   isBlocked: boolean;
 }
 
-export interface IGameDataProps {
-  gameData: {
-    lives: number;
-    word: string;
-    hint: string;
-    difficult: number;
-    triedLetters: string[];
-    performance: {
-      game: {
-        won: {
-          total: number;
-        };
-      };
-    };
-  };
-  isLoading?: boolean;
-}
-
 export interface IFlexColumnStyle {
   alignItems?: string;
   justifyContent?: string;
